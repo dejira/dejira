@@ -19,4 +19,4 @@
 * 👉 **[soc-analyst-portfolio](https://github.com)** — практические разборы киберинцидентов по матрице MITRE ATT&CK (анализ фишинга, вредоносного PowerShell, сетевого трафика и рекомендации по реагированию).
 
 #### 📫 Контакты для связи
-* **Email:** [lokka2008@rambler.ru]
+* **Email:** lokka2008@rambler.ru
